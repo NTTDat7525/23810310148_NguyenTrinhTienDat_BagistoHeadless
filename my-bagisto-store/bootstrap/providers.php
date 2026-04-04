@@ -1,6 +1,7 @@
 <?php
 
 use App\Providers\AppServiceProvider;
+use Bagisto\HeadlessEcommerce\Providers\HeadlessEcommerceServiceProvider;
 use Webkul\Admin\Providers\AdminServiceProvider;
 use Webkul\Attribute\Providers\AttributeServiceProvider;
 use Webkul\BookingProduct\Providers\BookingProductServiceProvider;
@@ -46,6 +47,11 @@ return [
      * Application service providers.
      */
     AppServiceProvider::class,
+
+    /**
+     * Headless E-Commerce service provider.
+     */
+    HeadlessEcommerceServiceProvider::class,
 
     /**
      * Webkul's service providers.
